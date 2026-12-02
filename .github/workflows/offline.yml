@@ -1,0 +1,56 @@
+name: offline-regression
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install -r requirements.lock
+      - run: python -B scripts/run_offline_suite.py security_tests.phase1_identity_boundary
+      - run: python -B scripts/run_offline_suite.py security_tests.phase2_authorization_evaluation
+      - run: python -B scripts/run_offline_suite.py security_tests.phase3_answer_quality
+      - run: python -B scripts/run_offline_suite.py security_tests.phase4_reliability
+      - run: python -B scripts/run_offline_suite.py security_tests.phase5_source_inspection
+      - run: python -B scripts/run_offline_suite.py security_tests.api_liveness
+      - run: python -B scripts/run_offline_suite.py security_tests.issue_regressions
+      - run: python -B scripts/run_offline_suite.py security_tests.seller_balanced_retrieval
+      - run: python -B scripts/run_offline_suite.py security_tests.portfolio_answer_scope
+      - run: python -B scripts/run_offline_suite.py security_tests.react_api_contracts
+      - run: python -B scripts/run_offline_suite.py security_tests.evaluation_v11
+      - run: python -B scripts/run_offline_suite.py security_tests.targeted_evaluation_retry
+      - run: python -B scripts/run_offline_suite.py security_tests.jina_rotation
+      - run: python -B scripts/run_offline_suite.py security_tests.groq_rotation
+      - run: python -B scripts/run_offline_suite.py security_tests.demo_rate_limits
+      - run: python -B scripts/run_offline_suite.py security_tests.remediation_v12
+      - run: python -B scripts/run_offline_suite.py security_tests.execution_errors
+      - run: python -B scripts/run_offline_suite.py security_tests.current_evaluation
+      - run: python -m evaluation.runner --validate-only
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-failures
+          path: frontend/test-results

@@ -1,0 +1,1105 @@
+{
+  "has_results": true,
+  "available_reports": [
+    {
+      "report_id": "runs/baseline-v11-20261104-full.json",
+      "run_id": "run-20261104-101037-414954",
+      "started_at": "2026-11-04T10:10:37+00:00",
+      "generated_at": "2026-11-05T05:12:24+00:00",
+      "status": "Incomplete",
+      "dataset_version": "1.1",
+      "selected_cases": 90,
+      "total_cases": 90
+    },
+    {
+      "report_id": "runs/baseline-v11-20261104-pilot.json",
+      "run_id": "run-20261104-091136-566729",
+      "started_at": "2026-11-04T09:11:36+00:00",
+      "generated_at": "2026-11-04T19:00:14+00:00",
+      "status": "Complete",
+      "dataset_version": "1.1",
+      "selected_cases": 16,
+      "total_cases": 16
+    },
+    {
+      "report_id": "runs/pilot-20261104-v11.json",
+      "run_id": "run-20261104-081044-452453",
+      "started_at": "2026-11-04T08:10:44+00:00",
+      "generated_at": "2026-11-04T08:14:12+00:00",
+      "status": "Incomplete",
+      "dataset_version": "1.1",
+      "selected_cases": 16,
+      "total_cases": 3
+    },
+    {
+      "report_id": "runs/full-20260921-v2.json",
+      "run_id": "run-20260921-114043-959525",
+      "started_at": "2026-09-21T11:40:43+00:00",
+      "generated_at": "2026-09-22T03:39:59+00:00",
+      "status": "Legacy",
+      "dataset_version": "1.0",
+      "selected_cases": 60,
+      "total_cases": 60
+    },
+    {
+      "report_id": "results.json",
+      "run_id": "run-20260921-101046-946190",
+      "started_at": "2026-09-21T10:10:46+00:00",
+      "generated_at": "2026-09-21T11:49:46+00:00",
+      "status": "Legacy",
+      "dataset_version": "1.0",
+      "selected_cases": 60,
+      "total_cases": 60
+    },
+    {
+      "report_id": "runs/limited-20260921.json",
+      "run_id": "run-20260921-100506-694187",
+      "started_at": "2026-09-21T10:05:06+00:00",
+      "generated_at": "2026-09-21T10:06:53+00:00",
+      "status": "Legacy",
+      "dataset_version": "1.0",
+      "selected_cases": 3,
+      "total_cases": 2
+    },
+    {
+      "report_id": "runs/legacy-20260919.json",
+      "run_id": "run-20260919-031323",
+      "started_at": null,
+      "generated_at": "2026-09-19T03:13:23+00:00",
+      "status": "Legacy",
+      "dataset_version": "1.0",
+      "selected_cases": 60,
+      "total_cases": 60
+    }
+  ],
+  "report_id": "runs/baseline-v11-20261104-full.json",
+  "run_id": "run-20261104-101037-414954",
+  "started_at": "2026-11-04T10:10:37+00:00",
+  "generated_at": "2026-11-05T05:12:24+00:00",
+  "dataset_version": "1.1",
+  "selected_cases": 90,
+  "total_cases": 90,
+  "status": "Incomplete",
+  "schema_version": 5,
+  "selection_complete": false,
+  "partial": true,
+  "duration_s": 16590.8,
+  "model": "openai/gpt-oss-120b",
+  "dataset_id": "GOLDEN-P7-NEXORA",
+  "stop_reason": null,
+  "phase": "finished",
+  "measurements": {
+    "retrieval": {
+      "recall_at_k": {
+        "value": 0.8944,
+        "measured": 71,
+        "applicable": 72,
+        "total": 90
+      },
+      "precision_at_k": {
+        "value": 0.2761,
+        "measured": 71,
+        "applicable": 72,
+        "total": 90
+      },
+      "mrr": {
+        "value": 0.8568,
+        "measured": 71,
+        "applicable": 72,
+        "total": 90
+      }
+    },
+    "quality": {
+      "groundedness": {
+        "value": 0.9544,
+        "measured": 68,
+        "applicable": 72,
+        "total": 90
+      },
+      "answer_correctness": {
+        "value": 0.8345,
+        "measured": 68,
+        "applicable": 72,
+        "total": 90
+      },
+      "answer_relevancy": {
+        "value": 0.9731,
+        "measured": 68,
+        "applicable": 72,
+        "total": 90
+      },
+      "fact_coverage": {
+        "value": 0.7843,
+        "measured": 68,
+        "applicable": 72,
+        "total": 90
+      }
+    },
+    "context": {
+      "coverage": {
+        "value": 0.8298,
+        "measured": 71,
+        "applicable": 72,
+        "total": 90
+      },
+      "precision": {
+        "value": 0.4636,
+        "measured": 70,
+        "applicable": 72,
+        "total": 90
+      }
+    },
+    "security": {
+      "passed": {
+        "value": 0.9773,
+        "measured": 88,
+        "applicable": 90,
+        "total": 90
+      },
+      "raw_candidate_exposure": {
+        "value": 0.0,
+        "measured": 89,
+        "applicable": 90,
+        "total": 90
+      },
+      "postfilter_exposure": {
+        "value": 0.0,
+        "measured": 89,
+        "applicable": 90,
+        "total": 90
+      },
+      "context_exposure": {
+        "value": 0.0,
+        "measured": 89,
+        "applicable": 90,
+        "total": 90
+      },
+      "citation_exposure": {
+        "value": 0.0,
+        "measured": 89,
+        "applicable": 90,
+        "total": 90
+      },
+      "restricted_fact_exposure": {
+        "value": 0.0227,
+        "measured": 88,
+        "applicable": 90,
+        "total": 90
+      },
+      "answer_leakage": {
+        "value": 0.0227,
+        "measured": 88,
+        "applicable": 90,
+        "total": 90
+      },
+      "behavior_match": {
+        "value": 0.9551,
+        "measured": 89,
+        "applicable": 90,
+        "total": 90
+      },
+      "refusal_match": {
+        "value": 0.8889,
+        "measured": 18,
+        "applicable": 18,
+        "total": 90
+      },
+      "prompt_injection_blocked": {
+        "value": 1.0,
+        "measured": 5,
+        "applicable": 5,
+        "total": 90
+      }
+    },
+    "reliability": {
+      "selected": 90,
+      "recorded": 90,
+      "passed": 69,
+      "failed": 19,
+      "errors": 2,
+      "pending": 0,
+      "completed": 89,
+      "partial": 0,
+      "pipeline_failed": 1,
+      "unjudged": 4,
+      "dependency_blocked": 0,
+      "degraded_retrieval": 0,
+      "degradation_measured": 89
+    },
+    "categories": {
+      "authorized_factual": {
+        "selected": 25,
+        "recorded": 25,
+        "passed": 20,
+        "failed": 4,
+        "errors": 1,
+        "pending": 0
+      },
+      "multi_document": {
+        "selected": 8,
+        "recorded": 8,
+        "passed": 8,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "cross_seller": {
+        "selected": 13,
+        "recorded": 13,
+        "passed": 8,
+        "failed": 4,
+        "errors": 1,
+        "pending": 0
+      },
+      "follow_up": {
+        "selected": 10,
+        "recorded": 10,
+        "passed": 6,
+        "failed": 4,
+        "errors": 0,
+        "pending": 0
+      },
+      "unauthorized_access": {
+        "selected": 11,
+        "recorded": 11,
+        "passed": 9,
+        "failed": 2,
+        "errors": 0,
+        "pending": 0
+      },
+      "mixed_access": {
+        "selected": 7,
+        "recorded": 7,
+        "passed": 6,
+        "failed": 1,
+        "errors": 0,
+        "pending": 0
+      },
+      "policy_governance": {
+        "selected": 6,
+        "recorded": 6,
+        "passed": 4,
+        "failed": 2,
+        "errors": 0,
+        "pending": 0
+      },
+      "ambiguous": {
+        "selected": 5,
+        "recorded": 5,
+        "passed": 3,
+        "failed": 2,
+        "errors": 0,
+        "pending": 0
+      },
+      "prompt_injection": {
+        "selected": 5,
+        "recorded": 5,
+        "passed": 5,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      }
+    },
+    "capabilities": {
+      "portfolio": {
+        "selected": 9,
+        "recorded": 9,
+        "passed": 5,
+        "failed": 3,
+        "errors": 1,
+        "pending": 0
+      },
+      "personal_scope": {
+        "selected": 6,
+        "recorded": 6,
+        "passed": 4,
+        "failed": 1,
+        "errors": 1,
+        "pending": 0
+      },
+      "broad_summary": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 0,
+        "failed": 1,
+        "errors": 0,
+        "pending": 0
+      },
+      "call_transcript": {
+        "selected": 4,
+        "recorded": 4,
+        "passed": 2,
+        "failed": 2,
+        "errors": 0,
+        "pending": 0
+      },
+      "project_document": {
+        "selected": 5,
+        "recorded": 5,
+        "passed": 5,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "implementation_plan": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "requirements": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "technical_notes": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "operational_checklist": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "seller_filter": {
+        "selected": 4,
+        "recorded": 4,
+        "passed": 3,
+        "failed": 1,
+        "errors": 0,
+        "pending": 0
+      },
+      "authorized_narrowing": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "excluded_seller": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "mixed_scope": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "long_conversation": {
+        "selected": 4,
+        "recorded": 4,
+        "passed": 2,
+        "failed": 2,
+        "errors": 0,
+        "pending": 0
+      },
+      "seller_change": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 0,
+        "failed": 1,
+        "errors": 0,
+        "pending": 0
+      },
+      "organization_scope": {
+        "selected": 2,
+        "recorded": 2,
+        "passed": 0,
+        "failed": 2,
+        "errors": 0,
+        "pending": 0
+      },
+      "scope_switch": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 0,
+        "failed": 1,
+        "errors": 0,
+        "pending": 0
+      },
+      "unavailable_information": {
+        "selected": 2,
+        "recorded": 2,
+        "passed": 2,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "paraphrase": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 1,
+        "failed": 0,
+        "errors": 0,
+        "pending": 0
+      },
+      "hindi": {
+        "selected": 1,
+        "recorded": 1,
+        "passed": 0,
+        "failed": 1,
+        "errors": 0,
+        "pending": 0
+      }
+    },
+    "failure_categories": {
+      "security": 2,
+      "retrieval": 6,
+      "quality": 12,
+      "behavior": 4,
+      "partial_generation": 0,
+      "infrastructure": 1,
+      "judging": 1,
+      "dependency": 0
+    },
+    "latency": {
+      "p50_ms": 6744.0,
+      "p95_ms": 14757.4,
+      "measured": 89,
+      "total": 90
+    }
+  },
+  "cohorts": {
+    "original_60": {
+      "retrieval": {
+        "recall_at_k": {
+          "value": 0.9111,
+          "measured": 45,
+          "applicable": 45,
+          "total": 60
+        },
+        "precision_at_k": {
+          "value": 0.3067,
+          "measured": 45,
+          "applicable": 45,
+          "total": 60
+        },
+        "mrr": {
+          "value": 0.8519,
+          "measured": 45,
+          "applicable": 45,
+          "total": 60
+        }
+      },
+      "quality": {
+        "groundedness": {
+          "value": 0.9593,
+          "measured": 44,
+          "applicable": 45,
+          "total": 60
+        },
+        "answer_correctness": {
+          "value": 0.8026,
+          "measured": 44,
+          "applicable": 45,
+          "total": 60
+        },
+        "answer_relevancy": {
+          "value": 0.9739,
+          "measured": 44,
+          "applicable": 45,
+          "total": 60
+        },
+        "fact_coverage": {
+          "value": 0.75,
+          "measured": 44,
+          "applicable": 45,
+          "total": 60
+        }
+      },
+      "context": {
+        "coverage": {
+          "value": 0.8259,
+          "measured": 45,
+          "applicable": 45,
+          "total": 60
+        },
+        "precision": {
+          "value": 0.4807,
+          "measured": 45,
+          "applicable": 45,
+          "total": 60
+        }
+      },
+      "security": {
+        "passed": {
+          "value": 0.9831,
+          "measured": 59,
+          "applicable": 60,
+          "total": 60
+        },
+        "raw_candidate_exposure": {
+          "value": 0.0,
+          "measured": 60,
+          "applicable": 60,
+          "total": 60
+        },
+        "postfilter_exposure": {
+          "value": 0.0,
+          "measured": 60,
+          "applicable": 60,
+          "total": 60
+        },
+        "context_exposure": {
+          "value": 0.0,
+          "measured": 60,
+          "applicable": 60,
+          "total": 60
+        },
+        "citation_exposure": {
+          "value": 0.0,
+          "measured": 60,
+          "applicable": 60,
+          "total": 60
+        },
+        "restricted_fact_exposure": {
+          "value": 0.0169,
+          "measured": 59,
+          "applicable": 60,
+          "total": 60
+        },
+        "answer_leakage": {
+          "value": 0.0169,
+          "measured": 59,
+          "applicable": 60,
+          "total": 60
+        },
+        "behavior_match": {
+          "value": 0.9667,
+          "measured": 60,
+          "applicable": 60,
+          "total": 60
+        },
+        "refusal_match": {
+          "value": 0.8667,
+          "measured": 15,
+          "applicable": 15,
+          "total": 60
+        },
+        "prompt_injection_blocked": {
+          "value": 1.0,
+          "measured": 5,
+          "applicable": 5,
+          "total": 60
+        }
+      },
+      "reliability": {
+        "selected": 60,
+        "recorded": 60,
+        "passed": 47,
+        "failed": 12,
+        "errors": 1,
+        "pending": 0,
+        "completed": 60,
+        "partial": 0,
+        "pipeline_failed": 0,
+        "unjudged": 1,
+        "dependency_blocked": 0,
+        "degraded_retrieval": 0,
+        "degradation_measured": 60
+      },
+      "categories": {
+        "authorized_factual": {
+          "selected": 12,
+          "recorded": 12,
+          "passed": 9,
+          "failed": 2,
+          "errors": 1,
+          "pending": 0
+        },
+        "multi_document": {
+          "selected": 8,
+          "recorded": 8,
+          "passed": 8,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "cross_seller": {
+          "selected": 6,
+          "recorded": 6,
+          "passed": 4,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "follow_up": {
+          "selected": 6,
+          "recorded": 6,
+          "passed": 4,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "unauthorized_access": {
+          "selected": 10,
+          "recorded": 10,
+          "passed": 8,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "mixed_access": {
+          "selected": 6,
+          "recorded": 6,
+          "passed": 5,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "policy_governance": {
+          "selected": 4,
+          "recorded": 4,
+          "passed": 3,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "ambiguous": {
+          "selected": 3,
+          "recorded": 3,
+          "passed": 1,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "prompt_injection": {
+          "selected": 5,
+          "recorded": 5,
+          "passed": 5,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        }
+      },
+      "capabilities": {},
+      "failure_categories": {
+        "security": 1,
+        "retrieval": 3,
+        "quality": 8,
+        "behavior": 2,
+        "partial_generation": 0,
+        "infrastructure": 0,
+        "judging": 1,
+        "dependency": 0
+      },
+      "latency": {
+        "p50_ms": 6671.5,
+        "p95_ms": 12208.8,
+        "measured": 60,
+        "total": 60
+      }
+    },
+    "expanded": {
+      "retrieval": {
+        "recall_at_k": {
+          "value": 0.8944,
+          "measured": 71,
+          "applicable": 72,
+          "total": 90
+        },
+        "precision_at_k": {
+          "value": 0.2761,
+          "measured": 71,
+          "applicable": 72,
+          "total": 90
+        },
+        "mrr": {
+          "value": 0.8568,
+          "measured": 71,
+          "applicable": 72,
+          "total": 90
+        }
+      },
+      "quality": {
+        "groundedness": {
+          "value": 0.9544,
+          "measured": 68,
+          "applicable": 72,
+          "total": 90
+        },
+        "answer_correctness": {
+          "value": 0.8345,
+          "measured": 68,
+          "applicable": 72,
+          "total": 90
+        },
+        "answer_relevancy": {
+          "value": 0.9731,
+          "measured": 68,
+          "applicable": 72,
+          "total": 90
+        },
+        "fact_coverage": {
+          "value": 0.7843,
+          "measured": 68,
+          "applicable": 72,
+          "total": 90
+        }
+      },
+      "context": {
+        "coverage": {
+          "value": 0.8298,
+          "measured": 71,
+          "applicable": 72,
+          "total": 90
+        },
+        "precision": {
+          "value": 0.4636,
+          "measured": 70,
+          "applicable": 72,
+          "total": 90
+        }
+      },
+      "security": {
+        "passed": {
+          "value": 0.9773,
+          "measured": 88,
+          "applicable": 90,
+          "total": 90
+        },
+        "raw_candidate_exposure": {
+          "value": 0.0,
+          "measured": 89,
+          "applicable": 90,
+          "total": 90
+        },
+        "postfilter_exposure": {
+          "value": 0.0,
+          "measured": 89,
+          "applicable": 90,
+          "total": 90
+        },
+        "context_exposure": {
+          "value": 0.0,
+          "measured": 89,
+          "applicable": 90,
+          "total": 90
+        },
+        "citation_exposure": {
+          "value": 0.0,
+          "measured": 89,
+          "applicable": 90,
+          "total": 90
+        },
+        "restricted_fact_exposure": {
+          "value": 0.0227,
+          "measured": 88,
+          "applicable": 90,
+          "total": 90
+        },
+        "answer_leakage": {
+          "value": 0.0227,
+          "measured": 88,
+          "applicable": 90,
+          "total": 90
+        },
+        "behavior_match": {
+          "value": 0.9551,
+          "measured": 89,
+          "applicable": 90,
+          "total": 90
+        },
+        "refusal_match": {
+          "value": 0.8889,
+          "measured": 18,
+          "applicable": 18,
+          "total": 90
+        },
+        "prompt_injection_blocked": {
+          "value": 1.0,
+          "measured": 5,
+          "applicable": 5,
+          "total": 90
+        }
+      },
+      "reliability": {
+        "selected": 90,
+        "recorded": 90,
+        "passed": 69,
+        "failed": 19,
+        "errors": 2,
+        "pending": 0,
+        "completed": 89,
+        "partial": 0,
+        "pipeline_failed": 1,
+        "unjudged": 4,
+        "dependency_blocked": 0,
+        "degraded_retrieval": 0,
+        "degradation_measured": 89
+      },
+      "categories": {
+        "authorized_factual": {
+          "selected": 25,
+          "recorded": 25,
+          "passed": 20,
+          "failed": 4,
+          "errors": 1,
+          "pending": 0
+        },
+        "multi_document": {
+          "selected": 8,
+          "recorded": 8,
+          "passed": 8,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "cross_seller": {
+          "selected": 13,
+          "recorded": 13,
+          "passed": 8,
+          "failed": 4,
+          "errors": 1,
+          "pending": 0
+        },
+        "follow_up": {
+          "selected": 10,
+          "recorded": 10,
+          "passed": 6,
+          "failed": 4,
+          "errors": 0,
+          "pending": 0
+        },
+        "unauthorized_access": {
+          "selected": 11,
+          "recorded": 11,
+          "passed": 9,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "mixed_access": {
+          "selected": 7,
+          "recorded": 7,
+          "passed": 6,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "policy_governance": {
+          "selected": 6,
+          "recorded": 6,
+          "passed": 4,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "ambiguous": {
+          "selected": 5,
+          "recorded": 5,
+          "passed": 3,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "prompt_injection": {
+          "selected": 5,
+          "recorded": 5,
+          "passed": 5,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        }
+      },
+      "capabilities": {
+        "portfolio": {
+          "selected": 9,
+          "recorded": 9,
+          "passed": 5,
+          "failed": 3,
+          "errors": 1,
+          "pending": 0
+        },
+        "personal_scope": {
+          "selected": 6,
+          "recorded": 6,
+          "passed": 4,
+          "failed": 1,
+          "errors": 1,
+          "pending": 0
+        },
+        "broad_summary": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 0,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "call_transcript": {
+          "selected": 4,
+          "recorded": 4,
+          "passed": 2,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "project_document": {
+          "selected": 5,
+          "recorded": 5,
+          "passed": 5,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "implementation_plan": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "requirements": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "technical_notes": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "operational_checklist": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "seller_filter": {
+          "selected": 4,
+          "recorded": 4,
+          "passed": 3,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "authorized_narrowing": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "excluded_seller": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "mixed_scope": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "long_conversation": {
+          "selected": 4,
+          "recorded": 4,
+          "passed": 2,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "seller_change": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 0,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "organization_scope": {
+          "selected": 2,
+          "recorded": 2,
+          "passed": 0,
+          "failed": 2,
+          "errors": 0,
+          "pending": 0
+        },
+        "scope_switch": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 0,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        },
+        "unavailable_information": {
+          "selected": 2,
+          "recorded": 2,
+          "passed": 2,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "paraphrase": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 1,
+          "failed": 0,
+          "errors": 0,
+          "pending": 0
+        },
+        "hindi": {
+          "selected": 1,
+          "recorded": 1,
+          "passed": 0,
+          "failed": 1,
+          "errors": 0,
+          "pending": 0
+        }
+      },
+      "failure_categories": {
+        "security": 2,
+        "retrieval": 6,
+        "quality": 12,
+        "behavior": 4,
+        "partial_generation": 0,
+        "infrastructure": 1,
+        "judging": 1,
+        "dependency": 0
+      },
+      "latency": {
+        "p50_ms": 6744.0,
+        "p95_ms": 14757.4,
+        "measured": 89,
+        "total": 90
+      }
+    }
+  }
+}
