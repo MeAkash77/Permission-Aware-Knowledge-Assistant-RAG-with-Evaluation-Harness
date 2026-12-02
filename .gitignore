@@ -1,4 +1,5 @@
 
+
 __pycache__/
 *.py[cod]
 .venv/
@@ -9,6 +10,7 @@ tests/
 test_*.py
 *_test.py
 conftest.py
+
 # Keep the offline regression suite under version control.
 !evaluation/tests/
 !evaluation/tests/**
@@ -18,11 +20,7 @@ evaluation/tests/**/__pycache__/
 htmlcov/
 .tox/
 
-
-
-
 .env
-
 
 .DS_Store
 Thumbs.db
@@ -34,14 +32,12 @@ ingestion/processed/revisions/
 ingestion/processed/active.json
 ingestion/reports/
 indexing/reports/indexing_report.json
-indexing/revisions/
 
 evaluation/tests/
 
 guide.md
 issue.md
 sofar.md
-
 
 # Logs
 *.log
@@ -58,3 +54,4 @@ frontend/playwright-report/
 frontend/test-results/
 !frontend/tests/
 !frontend/tests/**
+
